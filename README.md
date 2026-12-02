@@ -10,7 +10,6 @@
 | **Stack** | React 19, Vite 8, Node.js, Express 5, MongoDB (Mongoose 9), Google Gemini (`@google/genai`), Zod, JWT, Puppeteer, Docker |
 | **Security** | JWT auth with a token blacklist on logout, rate limiting on auth and API routes, per-user report isolation |
 | **Status** | Deployed on Vercel and Render. The backend has 2 smoke tests; there are no end-to-end tests and no formal evaluation of AI output quality yet. |
-| **Built with** | AI coding tools (Claude Code, Google Antigravity) |
 
 ### How it works
 1. The React app sends the job description, a self-description and an optional PDF resume to the Express API.
